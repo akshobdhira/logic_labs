@@ -1,0 +1,128 @@
+[
+  {
+    "id": "LC1",
+    "name": "LC1 Block",
+    "fullName": "Lecture Complex 1",
+    "floors": 4,
+    "totalRooms": 30,
+    "classrooms": 24,
+    "labs": 6,
+    "acCount": 30,
+    "acTonnage": 1.5,
+    "acWatts": 1750,
+    "lightingWatts": 160,
+    "projectors": 24,
+    "projectorWatts": 300,
+    "peakOccupancyHours": "9:00-17:00",
+    "coordinates": {
+      "x": 30,
+      "y": 40
+    },
+    "description": "Primary lecture halls for engineering and CS departments"
+  },
+  {
+    "id": "LC2",
+    "name": "LC2 Block",
+    "fullName": "Lecture Complex 2",
+    "floors": 7,
+    "totalRooms": 105,
+    "classrooms": 85,
+    "labs": 20,
+    "acCount": 105,
+    "acTonnage": 2,
+    "acWatts": 2300,
+    "lightingWatts": 160,
+    "projectors": 85,
+    "projectorWatts": 300,
+    "peakOccupancyHours": "9:00-18:00",
+    "coordinates": {
+      "x": 60,
+      "y": 40
+    },
+    "description": "Largest academic block — all B.Tech programmes"
+  },
+  {
+    "id": "LIB",
+    "name": "Library Block",
+    "fullName": "Central Library",
+    "floors": 3,
+    "totalRooms": 12,
+    "classrooms": 0,
+    "labs": 2,
+    "acCount": 18,
+    "acTonnage": 2,
+    "acWatts": 2300,
+    "lightingWatts": 200,
+    "projectors": 2,
+    "projectorWatts": 300,
+    "peakOccupancyHours": "8:00-21:00",
+    "coordinates": {
+      "x": 45,
+      "y": 20
+    },
+    "description": "Central library — open till 9pm on weekdays"
+  },
+  {
+    "id": "EXAM",
+    "name": "Exam Block",
+    "fullName": "Examination Department",
+    "floors": 2,
+    "totalRooms": 8,
+    "classrooms": 6,
+    "labs": 0,
+    "acCount": 10,
+    "acTonnage": 1.5,
+    "acWatts": 1750,
+    "lightingWatts": 160,
+    "projectors": 2,
+    "projectorWatts": 300,
+    "peakOccupancyHours": "9:00-17:00",
+    "coordinates": {
+      "x": 75,
+      "y": 25
+    },
+    "description": "Examination hall and administrative offices"
+  },
+  {
+    "id": "ACT",
+    "name": "Activity Center",
+    "fullName": "Student Activity Center",
+    "floors": 2,
+    "totalRooms": 10,
+    "classrooms": 2,
+    "labs": 0,
+    "acCount": 14,
+    "acTonnage": 2,
+    "acWatts": 2300,
+    "lightingWatts": 320,
+    "projectors": 3,
+    "projectorWatts": 500,
+    "peakOccupancyHours": "10:00-20:00",
+    "coordinates": {
+      "x": 20,
+      "y": 65
+    },
+    "description": "Auditorium, seminar halls, student club rooms"
+  },
+  {
+    "id": "FOOD",
+    "name": "Food Court & Aromas",
+    "fullName": "Food Court, Aromas & Departmental Store",
+    "floors": 1,
+    "totalRooms": 6,
+    "classrooms": 0,
+    "labs": 0,
+    "acCount": 8,
+    "acTonnage": 2,
+    "acWatts": 2300,
+    "lightingWatts": 400,
+    "projectors": 0,
+    "projectorWatts": 0,
+    "peakOccupancyHours": "8:00-22:00",
+    "coordinates": {
+      "x": 50,
+      "y": 70
+    },
+    "description": "Canteen, cafe, and campus store — high evening usage"
+  }
+]
