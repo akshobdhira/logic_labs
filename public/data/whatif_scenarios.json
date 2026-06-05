@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "scenario": "Turn off LC2 ACs after 6pm on all days",
+    "building": "LC2",
+    "description": "Schedule automated AC shutoff at 6:30pm daily. Currently ACs run till 8-9pm with zero occupancy.",
+    "hoursReducedPerDay": 2.5,
+    "annualSavingsRupees": 50400,
+    "monthlySavingsRupees": 4200,
+    "co2ReductionKgPerYear": 330,
+    "treesEquivalent": 16,
+    "feasibility": "Easy",
+    "implementationTime": "1 day",
+    "investmentRequired": 0,
+    "paybackPeriod": "Immediate",
+    "steps": [
+      "Contact facilities team to update AC timer schedule",
+      "Set shutoff time from 8:00pm to 6:30pm",
+      "Add override option for events/late sessions",
+      "Monitor first 2 weeks for compliance"
+    ]
+  },
+  {
+    "id": 2,
+    "scenario": "Consolidate Friday classes into LC1 only",
+    "building": "LC2",
+    "description": "Shift all Friday classes into LC1 Block. Keep LC2 fully powered down on Fridays.",
+    "hoursReducedPerDay": 12,
+    "annualSavingsRupees": 28800,
+    "monthlySavingsRupees": 2400,
+    "co2ReductionKgPerYear": 189,
+    "treesEquivalent": 9,
+    "feasibility": "Medium",
+    "implementationTime": "1 semester planning",
+    "investmentRequired": 0,
+    "paybackPeriod": "Immediate",
+    "steps": [
+      "Audit Friday LC2 timetable — identify all classes",
+      "Check LC1 capacity for Friday slots",
+      "Coordinate with academic scheduling team",
+      "Communicate building closure to students and faculty",
+      "Implement from next semester"
+    ]
+  },
+  {
+    "id": 3,
+    "scenario": "Close LC2 entirely during semester break (30 days)",
+    "building": "LC2",
+    "description": "Full shutdown of LC2 during vacation period. All systems off including standby.",
+    "hoursReducedPerDay": 12,
+    "annualSavingsRupees": 47333,
+    "monthlySavingsRupees": 47333,
+    "co2ReductionKgPerYear": 310,
+    "treesEquivalent": 15,
+    "feasibility": "Easy",
+    "implementationTime": "Immediate — next break",
+    "investmentRequired": 0,
+    "paybackPeriod": "Immediate",
+    "steps": [
+      "Identify exact break dates from academic calendar",
+      "Notify all departments 2 weeks in advance",
+      "Schedule full power-down checklist for last day",
+      "Assign security for daily visual check",
+      "Power-up checklist 2 days before semester resumes"
+    ]
+  },
+  {
+    "id": 4,
+    "scenario": "Shift computer labs to 10am-3pm solar peak hours",
+    "building": "LC1",
+    "description": "Reschedule high-power computer lab sessions to align with campus solar generation peak (10am-3pm). Reduces grid dependency.",
+    "hoursReducedPerDay": 0,
+    "annualSavingsRupees": 15600,
+    "monthlySavingsRupees": 1300,
+    "co2ReductionKgPerYear": 102,
+    "treesEquivalent": 5,
+    "feasibility": "Hard",
+    "implementationTime": "1 semester planning",
+    "investmentRequired": 0,
+    "paybackPeriod": "Immediate",
+    "steps": [
+      "Map current solar generation curve for campus",
+      "Identify all computer lab sessions outside 10am-3pm",
+      "Negotiate rescheduling with department heads",
+      "Update timetable for next semester",
+      "Track grid vs solar usage monthly"
+    ]
+  }
+]
